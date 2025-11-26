@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión - Login</title>
+    <meta name="description" content="Sistema de gestión con control de roles y versiones">
+    <meta name="keywords" content="login, gestión, roles, usuarios">
+    <meta property="og:title" content="Sistema de Gestión - Login">
+    <meta property="og:description" content="Sistema de gestión con control de roles y versiones">
+    <meta property="twitter:title" content="Sistema de Gestión - Login">
+    <meta property="twitter:description" content="Sistema de gestión con control de roles y versiones">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #f3a6c5;
+            --secondary-color: #fce4ec;
+            --accent-color: #ec407a;
+            --text-primary: #4a1942;
+            --text-secondary: #7b3b74;
+            --border-color: #f8bbd0;
+            --hover-color: #f48fb1;
+        }
+    }
+
+    @layer base {
+        body {
+            @apply bg-gradient-to-br from-pink-50 via-rose-50 to-pink-100 min-h-screen;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+    }
+
+    @layer components {
+        .btn-primary {
+            @apply bg-[var(--primary-color)] text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 hover:bg-[var(--accent-color)] hover:shadow-lg;
+        }
+        .input-field {
+            @apply w-full px-4 py-3 rounded-lg border-2 border-[var(--border-color)] focus:border-[var(--primary-color)] focus:outline-none transition-colors bg-white;
+        }
+        .card {
+            @apply bg-white rounded-xl shadow-lg p-6 border border-[var(--border-color)];
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="components/LoginForm.js"></script>
+    <script type="text/babel" src="utils/auth.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
